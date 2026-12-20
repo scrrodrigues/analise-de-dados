@@ -1,0 +1,6 @@
+arquivo,linhas_lidas,preliminares_removidas,nao_fetal_removidos,linhas_apos_filtros,chave_nula,chaves_duplicadas,MB_intermediario,fracao_amostragem,linhas_finais,MB_final
+base_mortalidade_centro_oeste,719707,168428,0,551279,0,0,1.59,1.0,551279,1.59
+base_mortalidade_nordeste,2674633,636158,0,2038475,0,0,5.71,1.0,2038475,5.71
+base_mortalidade_norte,677009,159263,0,517746,0,0,1.53,1.0,517746,1.53
+base_mortalidade_sudeste,4698795,1100582,0,3598213,0,0,9.73,1.0,3598213,9.73
+base_mortalidade_sul,1607818,382167,0,1225651,0,0,3.3,1.0,1225651,3.3
